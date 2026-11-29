@@ -10,7 +10,7 @@ if (!PW) { console.error('鍵を引数に'); process.exit(1); }
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://mm738966m-boop.github.io/onomichi-share/';
 const PAGES = [
-  { src: 'src/shinkou_kouhan.html', out: 'shinkou/index.html', title: '後半3回の進行表', ogTitle: '後半3回の進行表', ogDesc: 'AI仕事術勉強会の進行役の資料（90分の流れ・台詞・チャットに貼る文面）', og: 'og_shinkou.png' },
+  { src: 'src/shinkou_kouhan.html', out: 'shinkou/index.html', title: '60分版の進行表', ogTitle: '勉強会の進行表', ogDesc: 'AI仕事術勉強会の進行役の資料（90分の流れ・台詞・チャットに貼る文面）', og: 'og_shinkou.png' },
 ];
 
 const b64 = u8 => Buffer.from(u8).toString('base64');
