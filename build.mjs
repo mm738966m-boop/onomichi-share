@@ -11,7 +11,7 @@ const ROOT = dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://go.fulfull.jp/onomichi-share/';
 const PAGES = [
   { src: 'src/shinkou_kouhan.html', out: 'shinkou/index.html', title: '60分版の進行表', ogTitle: '勉強会の進行表', ogDesc: 'AI仕事術勉強会の進行役の資料（90分の流れ・台詞・チャットに貼る文面）', og: 'og_shinkou.png' },
-  { src: 'src/yoyaku_skill.html', out: 'yoyaku-skill/index.html', title: '予約フォームを、自分の担当でつくる', ogTitle: '予約フォームを、自分の担当でつくる', ogDesc: '予約フォームを自分の担当にする手順（Claudeのスキルと使い方）', og: 'og_yoyaku.png' },
+  { src: 'src/yoyaku_skill.html', out: 'yoyaku-skill/index.html', title: '予約フォームを、自分の担当でつくる', ogTitle: '予約フォームを、自分の担当でつくる', ogDesc: '予約フォームを自分の担当にするために、教えてほしい3つのこと', og: 'og_yoyaku.png' },
   { src: 'src/slides60.html', out: 'slides/index.html', title: 'スライド一覧', ogTitle: '勉強会のスライド', ogDesc: 'AI仕事術勉強会の当日スライド（60分版）', og: 'og_shinkou.png' },
 ];
 
